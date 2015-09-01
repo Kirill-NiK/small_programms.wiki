@@ -1,5 +1,6 @@
 Test_coverage_and_method_Information_for_QReal_project
-Commit:_ 107b8f15f12dbb437d6e2f0e4d1aa4d42d0705c2 
-Pull_request:_ false 
-Branch:_ master 
-Travis_OS:_ linux
+Commit: eab471577b52b293961b39edf99dbd7c7726364d 
+Pull_request: false 
+Branch: master 
+Travis_OS_name: linux \Commit_range: 87ded5deb76b...eab471577b52 
+Travis_repos_slug_(owner_name/repo_name): Kirill-NiK/small_programms
