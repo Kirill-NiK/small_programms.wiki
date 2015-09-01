@@ -1,5 +1,5 @@
 Test_coverage_and_method_Information_for_QReal_project
-Commit:_ 6d66370ac9a4541f328bfe066315d33f7820d69c 
+Commit:_ 107b8f15f12dbb437d6e2f0e4d1aa4d42d0705c2 
 Pull_request:_ false 
 Branch:_ master 
 Travis_OS:_ linux
